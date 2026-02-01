@@ -81,7 +81,7 @@ Classification report generated after model evaluation:
 
 1. Clone the repository
 ```text
-git clone https://github.com/your-username/logistic_classification.git
+git clone https://github.com/btboilerplate/Logistic_Classification.git
 ```
 2. Install required libraries
 ```text
